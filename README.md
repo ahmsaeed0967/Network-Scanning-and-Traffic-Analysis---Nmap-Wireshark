@@ -6,6 +6,8 @@ A lab project where we scanned a deliberately vulnerable machine with Nmap and w
 
 **Full report:** [Cyber_Project_Document.pdf](Cyber_Project_Document.pdf) (28 pages)
 
+[Watch the short walkthrough video](docs/demo.mp4) (66 seconds, no sound, made from the screenshots in our report)
+
 ## Lab setup
 
 | Machine | Role |
